@@ -1,6 +1,6 @@
-Please make sure to have a Bash Shell and Git installed **before** the workshop.
+In preparation of the Git and GitHub training workshop, please make sure to have a Bash Shell and Git installed.
 
-**If you do not have admin access on your computer or have any difficulty meeting these prerequisites please contact evan.thornberry@ubc.ca.**
+If you do not have admin access on your computer or have any difficulty meeting these prerequisites please contact evan.thornberry@ubc.ca.
 
 ## 1. Create a free [GitHub account](https://github.com).
 Many of you already have one, but in case you don't please sign up using the link above.
@@ -17,6 +17,7 @@ The easiest pathway on Windows is to turn on "Windows Subsystem for Linux" follo
 If you want to take a more manual route with installing on Windows, follow these instructions to download the Bash Shell and Git at the same time (a [Video Tutorial](https://www.youtube.com/watch?v=339AEqk9c-8) is also available).    
     1. Download the Git for Windows [installer](https://git-for-windows.github.io).     
     2. Run the installer and follow the steps below:
+
 - Click on "Next" four times (two times if you've previously installed Git). You don't need to change anything in the Information, location, components, and start menu screens.
 - From the dropdown menu select "Use the nano editor by default" and click on "Next".
 - Ensure that "Git from the command line and also from 3rd-party software" is selected and click on "Next". (If you don't do this Git Bash will not work properly, requiring you to remove the Git Bash installation, re-run the installer and to select the "Git from the command line and also from 3rd-party software" option.).
@@ -26,7 +27,9 @@ If you want to take a more manual route with installing on Windows, follow these
 - Ensure that "Enable file system caching" and "Enable Git Credential Manager" are selected and click on "Next".    
 - Click "Install".    
 - Click "Finish".    
+
     3. If your "HOME" environment variable is not set (or you don't know what this is):    
+
 - Open command prompt (Open Start Menu then type `cmd` and press "Enter".   
 - Type the following line into the command prompt window exactly as shown: 
          `setx HOME "%USERPROFILE%"`.   
