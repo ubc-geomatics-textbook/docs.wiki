@@ -14,9 +14,9 @@ Please make sure to have a Bash Shell and Git installed **before** the workshop.
 If you want to take a more manual route with installing on Windows, follow these instructions to download the Bash Shell and Git at the same time (a [Video Tutorial](https://www.youtube.com/watch?v=339AEqk9c-8) is also available).    
     1. Download the Git for Windows [installer](https://git-for-windows.github.io).     
     2. Run the installer and follow the steps below:    
-        * 1. Click on "Next" four times (two times if you've previously installed Git). You don't need to change anything in the Information, location, components, and start menu screens.    
-        * 2. From the dropdown menu select "Use the nano editor by default" and click on "Next".    
-        * 3. Ensure that "Git from the command line and also from 3rd-party software" is selected and click on "Next". (If you don't do this Git Bash will not work properly, requiring you to remove the Git Bash installation, re-run the installer and to select the "Git from the command line and also from 3rd-party software" option.).   
+        ** 1. Click on "Next" four times (two times if you've previously installed Git). You don't need to change anything in the Information, location, components, and start menu screens.    
+        ** 2. From the dropdown menu select "Use the nano editor by default" and click on "Next".    
+        ** 3. Ensure that "Git from the command line and also from 3rd-party software" is selected and click on "Next". (If you don't do this Git Bash will not work properly, requiring you to remove the Git Bash installation, re-run the installer and to select the "Git from the command line and also from 3rd-party software" option.).   
         * 4. Ensure that "Use the native Windows Secure Channel library" is selected and click on "Next".    
         * 5. Ensure that "Checkout Windows-style, commit Unix-style line endings" is selected and click on "Next".    
         * 6. Ensure that "Use Windows' default console window" is selected and click on "Next".    
