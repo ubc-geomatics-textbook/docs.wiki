@@ -26,8 +26,9 @@ If you want to take a more manual route with installing on Windows, follow these
 - Ensure that "Use Windows' default console window" is selected and click on "Next".    
 - Ensure that "Enable file system caching" and "Enable Git Credential Manager" are selected and click on "Next".    
 - Click "Install".    
-- Click "Finish".    
-**3. If your "HOME" environment variable is not set (or you don't know what this is):** 
+- Click "Finish".   
+ 
+**3. If your "HOME" environment variable is not set (or you don't know what this is):**   
 
 - Open command prompt (Open Start Menu then type `cmd` and press "Enter".   
 - Type the following line into the command prompt window exactly as shown: 
