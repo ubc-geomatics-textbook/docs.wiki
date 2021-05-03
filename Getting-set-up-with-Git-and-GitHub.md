@@ -2,11 +2,12 @@ Please make sure to have a Bash Shell and Git installed **before** the workshop.
 
 **If you do not have admin access on your computer or have any difficulty meeting these prerequisites please contact evan.thornberry@ubc.ca.**
 
-## **1. Create a free [GitHub account](https://github.com)**.
+## 1. Create a free [GitHub account](https://github.com).
 
-## **2. Email your GitHub username to evan.thornberry@ubc.ca so that I can add you as member of our project's GitHub organization.
+## 2. Email your GitHub username to evan.thornberry@ubc.ca.
+Eventually I'll need to add you as member of our project's GitHub organization.
 
-## **3. Install the Bash Shell and Git**
+## 3. Install the Bash Shell and Git
 ### **Mac** and **Linux**. 
 Bash is already installed (no action required). Install Git using [these instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 ### **Windows**. 
@@ -33,7 +34,7 @@ If you want to take a more manual route with installing on Windows, follow these
 
 This will provide you with both Git and Bash in the Git Bash program.
 
- **4. Configure Git user name and email**  
+## 4. Configure Git user name and email
 Open Bash (_Terminal_ in Mac, _Git Bash_ in Windows) and enter the following commands to configure Git. (Note that `$` represents the command prompt; the commands themselves start with the word `git`.)
 
 ~~~
@@ -43,7 +44,7 @@ $ git config --global user.email "your@email"
 
 This is only required once. Your user name and email will be recorded with each change you make to documents tracked with Git. The email address should be the same one you used when setting up your GitHub account.
 
- **5. (OPTIONAL) Set your preferred text editor**  
+## 5. (OPTIONAL) Set your preferred text editor
 Git sometimes opens a text editor automatically so you can complete a task. The Git default is the Vi/Vim text editor, which some users may find difficult to use. To change the default text editor run the command below and indicate your preferred editor. This can be any text editor, but common choices are `"notepad"` on Windows and `"nano"` on Mac or Linux.
 
 ~~~
