@@ -1,14 +1,17 @@
 ### Git and GitHub setup
 Please make sure to have a Bash Shell and Git installed **before** the workshop.
 
-If you do not have access to a laptop or have difficulty meeting these prerequisites please contact eka.grguric@ubc.ca.  We will do our best to ensure everyone can participate.
-{: .info }
+**If you do not have admin access on your computer or have any difficulty meeting these prerequisites please contact evan.thornberry@ubc.ca.**
 
- **1. Create a free [GitHub account](https://github.com)**
+ **1. Create a free [GitHub account](https://github.com)**.
 
- **2. Install the Bash Shell and Git**
+ **2. Email your GitHub username to evan.thornberry@ubc.ca so that I can add you as member of our project's GitHub organization.
+
+ **3. Install the Bash Shell and Git**
 - **Mac** and **Linux**. Bash is already installed (no action required). Install Git using [these instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
-- **Windows**. The easiest pathway on Windows is to turn on "Windows Subsystem for Linux" following [these instructions](https://stackoverflow.com/questions/36352627/how-to-enable-bash-in-windows-10-developer-preview/36465000#36465000). If you want to take a more manual route on Windows, follow these instructions to download the Bash Shell and Git at the same time (a [Video Tutorial](https://www.youtube.com/watch?v=339AEqk9c-8) is also available).
+- **Windows**. The easiest pathway on Windows is to turn on "Windows Subsystem for Linux" following [these instructions](https://stackoverflow.com/questions/36352627/how-to-enable-bash-in-windows-10-developer-preview/36465000#36465000). *Using these instructions may require a restart after enabling the "Windows Subsystem for Linux", and an issue where the command prompt won't load for you to type `bash`. In this case, use [these instructions](https://appuals.com/how-to-fix-windows-subsystem-for-linux-has-no-installed-distributions-error/) to fix the issue.*
+
+If you want to take a more manual route with installing on Windows, follow these instructions to download the Bash Shell and Git at the same time (a [Video Tutorial](https://www.youtube.com/watch?v=339AEqk9c-8) is also available).
     1. Download the Git for Windows [installer](https://git-for-windows.github.io).
     2. Run the installer and follow the steps below:
         1. Click on "Next" four times (two times if you've previously installed Git). You don't need to change anything in the Information, location, components, and start menu screens.
