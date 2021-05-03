@@ -3,6 +3,7 @@ Please make sure to have a Bash Shell and Git installed **before** the workshop.
 **If you do not have admin access on your computer or have any difficulty meeting these prerequisites please contact evan.thornberry@ubc.ca.**
 
 ## 1. Create a free [GitHub account](https://github.com).
+Many of you already have one, but in case you don't please sign up using the link above.
 
 ## 2. Email your GitHub username to evan.thornberry@ubc.ca.
 Eventually I'll need to add you as member of our project's GitHub organization.
