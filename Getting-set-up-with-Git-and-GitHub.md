@@ -8,8 +8,10 @@ Please make sure to have a Bash Shell and Git installed **before** the workshop.
  **2. Email your GitHub username to evan.thornberry@ubc.ca so that I can add you as member of our project's GitHub organization.
 
  **3. Install the Bash Shell and Git**
-- **Mac** and **Linux**. Bash is already installed (no action required). Install Git using [these instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
-- **Windows**. The easiest pathway on Windows is to turn on "Windows Subsystem for Linux" following [these instructions](https://stackoverflow.com/questions/36352627/how-to-enable-bash-in-windows-10-developer-preview/36465000#36465000). *Using these instructions may require a restart after enabling the "Windows Subsystem for Linux", and an issue where the command prompt won't load for you to type `bash`. In this case, use [these instructions](https://appuals.com/how-to-fix-windows-subsystem-for-linux-has-no-installed-distributions-error/) to fix the issue.*
+### **Mac** and **Linux**. 
+Bash is already installed (no action required). Install Git using [these instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+### **Windows**. 
+The easiest pathway on Windows is to turn on "Windows Subsystem for Linux" following [these instructions](https://stackoverflow.com/questions/36352627/how-to-enable-bash-in-windows-10-developer-preview/36465000#36465000). *Using these instructions may require a restart after enabling the "Windows Subsystem for Linux", and an issue where the command prompt won't load for you to type `bash`. In this case, use [these instructions](https://appuals.com/how-to-fix-windows-subsystem-for-linux-has-no-installed-distributions-error/) to fix the issue.*
 
 If you want to take a more manual route with installing on Windows, follow these instructions to download the Bash Shell and Git at the same time (a [Video Tutorial](https://www.youtube.com/watch?v=339AEqk9c-8) is also available).    
     1. Download the Git for Windows [installer](https://git-for-windows.github.io).     
@@ -32,7 +34,7 @@ If you want to take a more manual route with installing on Windows, follow these
 
 This will provide you with both Git and Bash in the Git Bash program.
 
- **3. Configure Git user name and email**  
+ **4. Configure Git user name and email**  
 Open Bash (_Terminal_ in Mac, _Git Bash_ in Windows) and enter the following commands to configure Git. (Note that `$` represents the command prompt; the commands themselves start with the word `git`.)
 
 ~~~
@@ -42,7 +44,7 @@ $ git config --global user.email "your@email"
 
 This is only required once. Your user name and email will be recorded with each change you make to documents tracked with Git. The email address should be the same one you used when setting up your GitHub account.
 
- **4. (OPTIONAL) Set your preferred text editor**  
+ **5. (OPTIONAL) Set your preferred text editor**  
 Git sometimes opens a text editor automatically so you can complete a task. The Git default is the Vi/Vim text editor, which some users may find difficult to use. To change the default text editor run the command below and indicate your preferred editor. This can be any text editor, but common choices are `"notepad"` on Windows and `"nano"` on Mac or Linux.
 
 ~~~
