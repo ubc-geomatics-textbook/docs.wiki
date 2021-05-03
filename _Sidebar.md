@@ -1,3 +1,0 @@
-* home
-technical workflow
-* etc.
