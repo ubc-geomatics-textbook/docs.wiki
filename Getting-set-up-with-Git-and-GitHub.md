@@ -16,19 +16,19 @@ If you want to take a more manual route with installing on Windows, follow these
     2. Run the installer and follow the steps below:
 - Click on "Next" four times (two times if you've previously installed Git). You don't need to change anything in the Information, location, components, and start menu screens.
 - From the dropdown menu select "Use the nano editor by default" and click on "Next".
-        - Ensure that "Git from the command line and also from 3rd-party software" is selected and click on "Next". (If you don't do this Git Bash will not work properly, requiring you to remove the Git Bash installation, re-run the installer and to select the "Git from the command line and also from 3rd-party software" option.).
-        - Ensure that "Use the native Windows Secure Channel library" is selected and click on "Next".    
-        - Ensure that "Checkout Windows-style, commit Unix-style line endings" is selected and click on "Next".    
-        - Ensure that "Use Windows' default console window" is selected and click on "Next".    
-        - Ensure that "Enable file system caching" and "Enable Git Credential Manager" are selected and click on "Next".    
-        - Click "Install".    
-        - Click "Finish".    
+- Ensure that "Git from the command line and also from 3rd-party software" is selected and click on "Next". (If you don't do this Git Bash will not work properly, requiring you to remove the Git Bash installation, re-run the installer and to select the "Git from the command line and also from 3rd-party software" option.).
+- Ensure that "Use the native Windows Secure Channel library" is selected and click on "Next".    
+- Ensure that "Checkout Windows-style, commit Unix-style line endings" is selected and click on "Next".    
+- Ensure that "Use Windows' default console window" is selected and click on "Next".    
+- Ensure that "Enable file system caching" and "Enable Git Credential Manager" are selected and click on "Next".    
+- Click "Install".    
+- Click "Finish".    
     3. If your "HOME" environment variable is not set (or you don't know what this is):    
-        - Open command prompt (Open Start Menu then type `cmd` and press "Enter".   
-        - Type the following line into the command prompt window exactly as shown: 
+- Open command prompt (Open Start Menu then type `cmd` and press "Enter".   
+- Type the following line into the command prompt window exactly as shown: 
          `setx HOME "%USERPROFILE%"`.   
-        - Press "Enter." you should see `SUCCESS: Specified value was saved.`.   
-        - Quit command prompt by typing `exit` then pressing "Enter".   
+- Press "Enter." you should see `SUCCESS: Specified value was saved.`.   
+- Quit command prompt by typing `exit` then pressing "Enter".   
 
 This will provide you with both Git and Bash in the Git Bash program.
 
