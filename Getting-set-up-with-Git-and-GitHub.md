@@ -15,8 +15,8 @@ Bash is already installed (no action required). Install Git using [these instruc
 The easiest pathway on Windows is to turn on "Windows Subsystem for Linux" following [these instructions](https://stackoverflow.com/questions/36352627/how-to-enable-bash-in-windows-10-developer-preview/36465000#36465000). *Using these instructions may require a restart after enabling the "Windows Subsystem for Linux", and an issue where the command prompt won't load for you to type `bash`. In this case, use [these instructions](https://appuals.com/how-to-fix-windows-subsystem-for-linux-has-no-installed-distributions-error/) to fix the issue.*
 
 If you want to take a more manual route with installing on Windows, follow these instructions to download the Bash Shell and Git at the same time (a [Video Tutorial](https://www.youtube.com/watch?v=339AEqk9c-8) is also available).    
-    1. Download the Git for Windows [installer](https://git-for-windows.github.io).     
-    2. Run the installer and follow the steps below:
+    **1. Download the Git for Windows [installer](https://git-for-windows.github.io).**     
+    **2. Run the installer and follow the steps below:**
 
 - Click on "Next" four times (two times if you've previously installed Git). You don't need to change anything in the Information, location, components, and start menu screens.
 - From the dropdown menu select "Use the nano editor by default" and click on "Next".
@@ -27,8 +27,7 @@ If you want to take a more manual route with installing on Windows, follow these
 - Ensure that "Enable file system caching" and "Enable Git Credential Manager" are selected and click on "Next".    
 - Click "Install".    
 - Click "Finish".    
-
-    3. If your "HOME" environment variable is not set (or you don't know what this is):    
+**3. If your "HOME" environment variable is not set (or you don't know what this is):** 
 
 - Open command prompt (Open Start Menu then type `cmd` and press "Enter".   
 - Type the following line into the command prompt window exactly as shown: 
