@@ -1,13 +1,12 @@
-### Git and GitHub setup
 Please make sure to have a Bash Shell and Git installed **before** the workshop.
 
 **If you do not have admin access on your computer or have any difficulty meeting these prerequisites please contact evan.thornberry@ubc.ca.**
 
- **1. Create a free [GitHub account](https://github.com)**.
+## **1. Create a free [GitHub account](https://github.com)**.
 
- **2. Email your GitHub username to evan.thornberry@ubc.ca so that I can add you as member of our project's GitHub organization.
+## **2. Email your GitHub username to evan.thornberry@ubc.ca so that I can add you as member of our project's GitHub organization.
 
- **3. Install the Bash Shell and Git**
+## **3. Install the Bash Shell and Git**
 ### **Mac** and **Linux**. 
 Bash is already installed (no action required). Install Git using [these instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 ### **Windows**. 
