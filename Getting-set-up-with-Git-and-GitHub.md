@@ -12,7 +12,7 @@ Eventually I'll need to add you as member of our project's GitHub organization.
 ### **Mac** and **Linux**. 
 Bash is already installed (no action required). Install Git using [these instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 ### **Windows**. 
-The easiest pathway on Windows is to turn on "Windows Subsystem for Linux" following [these instructions](https://stackoverflow.com/questions/36352627/how-to-enable-bash-in-windows-10-developer-preview/36465000#36465000). *Using these instructions may require a restart after enabling the "Windows Subsystem for Linux", and an issue where the command prompt won't load for you to type `bash`. In this case, use [these instructions](https://appuals.com/how-to-fix-windows-subsystem-for-linux-has-no-installed-distributions-error/) to fix the issue.*
+The easiest pathway on Windows is to turn on "Windows Subsystem for Linux" following [these instructions](https://docs.microsoft.com/en-us/windows/wsl/install-win10) [~~these instructions~~](https://stackoverflow.com/questions/36352627/how-to-enable-bash-in-windows-10-developer-preview/36465000#36465000). *This may require a restart after enabling the "Windows Subsystem for Linux", and an issue where the command prompt won't load for you to type `bash`. In this case, use [these instructions](https://appuals.com/how-to-fix-windows-subsystem-for-linux-has-no-installed-distributions-error/) to fix the issue.*
 
 If you want to take a more manual route with installing on Windows, follow these instructions to download the Bash Shell and Git at the same time (a [Video Tutorial](https://www.youtube.com/watch?v=339AEqk9c-8) is also available).    
     **1. Download the Git for Windows [installer](https://git-for-windows.github.io).**     
