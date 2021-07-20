@@ -2,7 +2,7 @@ July 19, 2021
 
 To see the rendered chapter content live in the browser, you can publish knited content in our `/docs` folder using [GitHub Pages](https://pages.github.com/). We'll use this method to share links of our chapter drafts by July 31st. 
 
-Below are the steps to publish your content. You can go through these steps at anytime, but will only need to do the first one once. Any future pushes of content to your fork in your `/docs` folder will automatically update live on the web. For example, Francois has published the content for his chapter on [LiDAR Acquisition and Analysis here](https://francoisdt14.github.io/geomatics-textbook/LiDAR-acquisition-and-analysis.html), and any further pushes to his fork's `/docs` folder will automatically be updated at that link.
+Below are the steps to publish your content. You can go through these steps at anytime, but will only need to do the first 2 parts once. Any future pushes of content to your fork in your `/docs` folder will automatically update live on the web. For example, Francois has published the content for his chapter on [LiDAR Acquisition and Analysis here](https://francoisdt14.github.io/geomatics-textbook/LiDAR-acquisition-and-analysis.html), and any further pushes to his fork's `/docs` folder will automatically be updated at that link.
 
 ## Configure GitHub Pages for your fork
 You will only need to do this step one time.
@@ -23,7 +23,7 @@ Some of you have also merged the most recent changes in the original repository 
 Once you have knit your files, verify they are working in RStudio.
 
 ## Create your .nojekyll file
-Long story short, you will need to tell GitHub Pages that we are not using [Jekyll](https://jekyllrb.com/) for generating our website pages. 
+Long story short, you will need to tell GitHub Pages that we are not using [Jekyll](https://jekyllrb.com/) for generating our website pages. You will also only need to do this part one time. 
 
 If you're using **Terminal** or **GitBash**, you can create a new file called `.nojekyll` using:
 ```
@@ -33,7 +33,7 @@ If you're using **RStudio**, you in the console type:
 ```
 file.create('/docs/.nojekyll')
 ```
-You don't need to do anything else to this file. It just needs to be present in your `/docs` folder
+You don't need to do anything else to this file. It just needs to be present in your `/docs` folder or future builds of your site may not work correctly.
 ## Push your changes 
 Once you've verified your **knitted** content works as expected and have created your `.nojekyll` file,  `git add` the files to your staging area, `git commit` the changes, then `git push` them to your fork. 
 
