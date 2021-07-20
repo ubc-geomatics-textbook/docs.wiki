@@ -2,7 +2,7 @@ July 19, 2021
 
 To see the rendered chapter content live in the browser, you can publish knited content in our `/docs` folder using [GitHub Pages](https://pages.github.com/). We'll use this method to share links of our chapter drafts by July 31st. 
 
-Below are the steps to publish your content. You can go through these steps at anytime, but will only need to do the first one once. Any future pushes of content to your fork in your `/docs` folder will automatically update live on the web. For example, Francois has published the content for his chapter on [LiDAR Acquisition and Analysis here](https://francoisdt14.github.io/geomatics-textbook/LiDAR-acquisition-and-analysis.html#what-is-lidar), and any further pushes to his fork's `/docs` folder will automatically be updated at that link.
+Below are the steps to publish your content. You can go through these steps at anytime, but will only need to do the first one once. Any future pushes of content to your fork in your `/docs` folder will automatically update live on the web. For example, Francois has published the content for his chapter on [LiDAR Acquisition and Analysis here](https://francoisdt14.github.io/geomatics-textbook/LiDAR-acquisition-and-analysis.html), and any further pushes to his fork's `/docs` folder will automatically be updated at that link.
 
 ## Configure GitHub Pages for your fork
 You will only need to do this step one time.
