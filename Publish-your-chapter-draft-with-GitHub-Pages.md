@@ -27,11 +27,11 @@ Long story short, you will need to tell GitHub Pages that we are not using [Jeky
 
 If you're using **Terminal** or **GitBash**, you can create a new file called `.nojekyll` using:
 ```
-touch /docs/.nojekyll
+touch docs/.nojekyll
 ```
 If you're using **RStudio**, you in the console type:
 ```
-file.create('/docs/.nojekyll')
+file.create('docs/.nojekyll')
 ```
 You don't need to do anything else to this file. It just needs to be present in your `/docs` folder or future builds of your site may not work correctly.
 ## Push your changes 
