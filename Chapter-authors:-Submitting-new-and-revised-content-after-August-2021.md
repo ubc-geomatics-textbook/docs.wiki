@@ -45,6 +45,8 @@ git push
 ```
 
 ## Submit a pull request
-When your content is complete and you would like to submit it to the book, make sure it is pushed to your fork. Then, you can submit your content branch through a pull request. When submitting your pull request, be sure to submit your branch to `develop` on the central repository.
+**When your content is complete** and you would like to submit it to the book, make sure it is pushed to your fork. Then, you can submit your content branch through a pull request. When submitting your pull request, be sure to submit your branch to `develop` on the central repository. 
+
+
 
 
