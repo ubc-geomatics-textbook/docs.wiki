@@ -7,27 +7,44 @@ Your forks currently sync with the `main` branch, and so will need to be switche
 ## Create a new fork
 Delete your existing fork by going to **Settings** tab and scrolling to **Danger Zone**. Deleting your fork will also delete any work you've made since you submitted your last pull request.
 
-Once your fork has been deleted, you can create a new fork of the central repository. Your new fork will now have "This branch is even with ubc-geomatics-textbook:develop." just below your tabs.
+Once your fork has been deleted, you can create a new fork of the central repository. Your new fork will now have "This branch is even with ubc-geomatics-textbook:develop." just below your tabs in GitHub.
+
+Now you can `clone` this forked repo to work locally.
 
 ## Create a new Issue 
 Create a new GitHub Issue in the central repository by using the **New/revised chapter content** template. [You can do that here](https://github.com/ubc-geomatics-textbook/geomatics-textbook/issues/new/choose).
 
-## Clone the textbook repository
-You (chapter authors) are collaborators of the textbook's GitHub repository, and so you will be able to create new branches as you see fit. 
-### Pull new content
+Using this template, provide a **title, description of the content, and deadline**
 
-## Create a branch for your new Issue
+## Create a local branch for your new Issue.
 
+On your fork, you can create a new branch for your work and give it a name to tie it to the Issue you submitted. This will help us review your code later when you submit a pull request. To do this, make sure you are on the `develop` branch of your fork:
 ```
 git checkout develop
-git checkout -b issue_number_and_description
 ```
+Once on `develop`, create a new branch and give it a name that includes the Issue number and very short keyword description:
 
+```
+git checkout -b <issue-number-and-description>
+```
+If you use the `git branch` command, you will see the two branches on your local machine. An asterisk will appear next to the branch you are on. 
 
 ## Push your new branch to GitHub
+Use `git push` to connect your new branch to your fork.
+
+```
+git push -u origin <issue-number-and-description>
+```
+Now, you can work on this branch as you would normally, changing files and adding commit messages.
 
 ## Push new content to your branch
+Once you are ready to push new content to your branch on GitHub, you can use `git push` once again (make sure you are on your new content branch).
+
+```
+git push
+```
 
 ## Submit a pull request
+When your content is complete and you would like to submit it to the book, make sure it is pushed to your fork. Then, you can submit your content branch through a pull request. When submitting your pull request, be sure to submit your branch to `develop` on the central repository.
 
 
