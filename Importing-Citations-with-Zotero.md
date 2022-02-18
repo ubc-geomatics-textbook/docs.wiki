@@ -7,6 +7,6 @@ After you are done adding citations to your collection, right click on the folde
 ## Link Citations to Inline References
 Add your file to the "bibliography" array within the index.Rmd file. This will look like "bibliography/ch(number of chapter).bib", and you will see others there as well. Be sure to separate your file from the others with a comma. 
 
-Next, you will need to find each inline citation within your chapter and replace the citation with a link. This link will look like @authorname_date. Refer to [chapter 15](https://github.com/ubc-geomatics-textbook/geomatics-textbook/blob/725a119fecf8520358d5c4cbbc29de9c0f8eb22b/15-LiDAR-acquisition-and-analysis.Rmd) for some examples of what the inline references will look like.
+Next, you will need to find each inline citation within your chapter and replace the citation with a link. This link will look like @author_shortTitle_date. Refer to [chapter 15](https://github.com/ubc-geomatics-textbook/geomatics-textbook/blob/725a119fecf8520358d5c4cbbc29de9c0f8eb22b/15-LiDAR-acquisition-and-analysis.Rmd) for some examples of what the inline references will look like.
  
 The link text will depend on how Zotero has formatted your citations. Open your ch(number of chapter).bib file to see all of your citations. The link text to reference will be the first line within the curly brackets. Once you render the textbook, the links should lead to the corresponding full citation at the end of your chapter.
